@@ -1,0 +1,11 @@
+# dsh-cleaning-freq · 清洁频率
+
+## 工具
+
+- `cleaning_freq`：清洁频率：按参数精确计算，返回明确建议。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-cleaning-freq
+```
